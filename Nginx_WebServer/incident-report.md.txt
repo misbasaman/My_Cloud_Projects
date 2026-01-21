@@ -1,0 +1,32 @@
+# Incident Report
+
+## Incident 1 – Web Service Down
+**Issue:** Website unavailable  
+**Root Cause:** Nginx service stopped  
+**Resolution:** Restarted Nginx using systemctl  
+
+---
+
+## Incident 2 – Network Misconfiguration
+**Issue:** Connection timeout  
+**Root Cause:** HTTP (port 80) removed from Security Group  
+**Resolution:** Restored HTTP inbound rule  
+
+---
+
+## Incident 3 – Permission Misconfiguration
+**Issue:** 403 Forbidden  
+**Root Cause:** Incorrect file permissions on index.html  
+**Resolution:** Corrected permissions using chmod  
+
+---
+
+## Incident 4 – Disk Space Management
+**Issue:** Disk usage increase  
+**Root Cause:** Large file created on root filesystem  
+**Resolution:** Removed file and validated disk recovery  
+
+## Learnings
+- Troubleshoot in layers: network → service → application
+- Amazon Linux uses journalctl for logs
+- Disk issues usually affect root volumes, not /tmp

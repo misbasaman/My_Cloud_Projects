@@ -1,0 +1,21 @@
+# Commands Used
+
+## Nginx & Service Management
+sudo yum update -y
+sudo yum install nginx -y
+sudo systemctl start nginx
+sudo systemctl stop nginx
+sudo systemctl status nginx
+
+## Logs
+sudo journalctl -u nginx
+sudo journalctl -xe
+
+## Permissions
+sudo chmod 000 /usr/share/nginx/html/index.html
+sudo chmod 644 /usr/share/nginx/html/index.html
+
+## Disk Management
+df -h
+sudo fallocate -l 1G /var/log/bigfile.log
+sudo rm /var/log/bigfile.log
